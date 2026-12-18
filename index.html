@@ -142,7 +142,7 @@
   .grid2 label{margin-top:14px}
   .card h2.sec{margin-top:22px}
   select{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font-family:inherit;font-size:14px;background:#fff}
-  .chk{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:500;color:#444;margin-top:12px}
+  .chk{display:flex;align-items:center;gap:8px;min-height:44px;font-size:13px;font-weight:500;color:#444;margin-top:4px}
   #proposalPage .p-overview{margin:14px 44px 0;border:1px solid var(--line);border-radius:10px;overflow:hidden}
   #proposalPage .p-overview table{width:100%;border-collapse:collapse;font-size:13px}
   #proposalPage .p-overview th{width:110px;background:#F4F6FB;color:var(--navy);font-weight:700;text-align:left;padding:9px 16px;border-bottom:1px solid var(--line)}
@@ -723,7 +723,7 @@ function renderGenerator(){
       </div>
 
       <h2 class="sec">교육 구성 조립</h2>
-      <label class="chk"><input type="checkbox" id="builderOn"${BUILD.on ? ' checked' : ''}> 블록으로 조립하기 <span style="font-weight:400;color:var(--muted)">(총 교육 시간·시간표·교육 결과물·AI 이용료가 자동으로 채워집니다)</span></label>
+      <label class="chk"><input type="checkbox" id="builderOn"${BUILD.on ? ' checked' : ''}> <span>블록으로 조립하기 <span style="font-weight:400;color:var(--muted)">(총 교육 시간·시간표·교육 결과물·AI 이용료가 자동으로 채워집니다)</span></span></label>
       <div id="builderArea"></div>
 
       <h2 class="sec">교육 배경</h2>
